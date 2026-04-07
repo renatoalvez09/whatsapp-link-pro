@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WhatsApp Link Pro</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="logo.png">
+</head>
+<body>
+  <main class="container">
+
+    <section class="card">
+      <h1>WhatsApp Link Pro</h1>
+      <p class="subtitle">Gere links prontos para abrir conversa no WhatsApp.</p>
+
+      <div class="form-group">
+        <label for="phone">Número com DDI e DDD</label>
+        <input
+          type="text"
+          id="phone"
+          placeholder="Ex: 5586999999999"
+          maxlength="20"
+        />
+        <small>Use apenas números. Exemplo Brasil: 55 + DDD + número.</small>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Mensagem</label>
+        <textarea
+          id="message"
+          rows="5"
+          placeholder="Digite a mensagem que será enviada..."
+        ></textarea>
+      </div>
+
+      <div class="button-group">
+        <button id="generateBtn">Gerar link</button>
+        <button id="copyBtn" class="secondary">Copiar link</button>
+        <button id="openBtn" class="secondary">Abrir no WhatsApp</button>
+        <button id="saveTemplateBtn" class="secondary">Salvar mensagem</button>
+      </div>
+
+      <div class="result-box">
+        <label for="result">Link gerado</label>
+        <input type="text" id="result" readonly placeholder="O link aparecerá aqui" />
+      </div>
+
+      <div class="qr-section">
+        <h2>QR Code</h2>
+        <div id="qrcode"></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Mensagens salvas</h2>
+      <p class="subtitle">Clique em uma mensagem para reutilizar.</p>
+      <ul id="templatesList" class="templates-list"></ul>
+    </section>
+
+    <footer class="footer">
+  <p>© 2026 whatsApp link pro</p>
+
+  <div class="footer-links">
+    <a href="sobre.html">About</a>
+    <a href="contato.html">Contact</a>
+    <a href="serviço.html">Terms of Service</a>
+    <a href="politica.html">Privacy Policy</a>
+  </div>
+</footer>
+
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
