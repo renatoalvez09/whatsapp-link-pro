@@ -72,5 +72,3 @@ Sugestões e melhorias são bem-vindas!
 ---
 
 ## 📌 renatoalvez09
-
-Desenvolvido por você 😏
